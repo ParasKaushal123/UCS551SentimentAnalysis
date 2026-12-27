@@ -1,0 +1,26 @@
+{
+  "K-NN": {
+    "n_neighbors": 35,
+    "metric": "cosine"
+  },
+  "Decision Tree": {
+    "criterion": "gini",
+    "max_depth": 20,
+    "min_samples_leaf": 1
+  },
+  "Random Forest": {
+    "n_estimators": 100,
+    "max_depth": 40,
+    "min_samples_leaf": 3
+  },
+  "Naive Bayes": {
+    "alpha": 0.05
+  },
+  "Logistic Regression": {
+    "C": 1
+  },
+  "SVM": {
+    "kernel": "linear",
+    "C": 1
+  }
+}

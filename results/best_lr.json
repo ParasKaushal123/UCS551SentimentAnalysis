@@ -1,0 +1,8 @@
+{
+  "Batch GD": 0.1,
+  "SGD": 0.001,
+  "Mini-Batch GD": 0.1,
+  "Momentum": 0.1,
+  "RMSProp": 0.0001,
+  "Adam": 0.0001
+}
