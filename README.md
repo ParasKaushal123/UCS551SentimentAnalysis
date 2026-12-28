@@ -46,10 +46,12 @@ Macro F1 gives the three classes equal importance.
 - Neutral comments are the hardest: 42% are predicted wrong.
 
 ## Data
+*Note: Dataset files are excluded from this repository (code-only submission). To reproduce from scratch, download the public datasets from the sources below or collect YouTube comments using notebook 2.*
+
 | Source | Used for |
 |---|---|
 | [Yadav et al. (2020)](https://github.com/gptansh/Bilingual_Sentiment_Analysis_Pun-En), 4,812 labelled Punjabi-English comments | Training, validation and testing |
-| Our own YouTube comments | Second test set (**in progress:** not collected and labelled yet) |
+| Our own YouTube comments | Second test set |
 | SentiMix, IIIT-H Hindi-English and NLTK English tweets | Training the language classifier |
 
 Usernames of commenters are not saved. **Some comments in the data contain abusive language.**
@@ -72,7 +74,7 @@ pip install numpy pandas scipy scikit-learn matplotlib seaborn nltk requests jup
 | 9 | `Task8_Regularization.ipynb` | Reduces overfitting | 15 min |
 | 10 | `Task9_Evaluation.ipynb` | Final test and error analysis | 5 min |
 
-You can skip notebook 2: the others work without it. All the others already contain their outputs, and the graphs and tables are in `results/`.
+All notebooks already contain their saved outputs, and the graphs and tables are in `results/`.
 
 **To run notebook 2,** make a notebook called `youtubeapi.ipynb` in this folder with one cell:
 ```python
